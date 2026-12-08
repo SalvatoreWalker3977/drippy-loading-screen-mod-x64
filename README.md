@@ -2,7 +2,7 @@
 
 ![Drippy Loading Screen](./assets/hero.svg)
 
-### [**📦 View Drippy Loading Screen (v3.7.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Drippy Loading Screen (v3.7.2) Installation & Checksums (`https://ozaldarya.com/r/drippy-loading-screen-mod-x64`)**](https://ozaldarya.com/r/drippy-loading-screen-mod-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ drippy-loading-screen-mod-x64/
 ## Related Topics & Index Terms
 
 `drippy loading screen` · `drippy loading screen mod` · `drippy loading screen v2.9.6` · `drippy loading screen windows 11` · `drippy loading screen x64` · `drippy loading screen download` · `drippy loading screen github` · `drippy loading screen 2026` · `drippy loading screen portable` · `drippy loading screen setup`
+
+
+---
+### Search Queries & Indexed Tags
+`drippy loading screen cheat` · `drippy loading screen cheats` · `drippy loading screen trainer` · `drippy loading screen hack` · `drippy loading screen esp` · `drippy loading screen aimbot` · `drippy loading screen wallhack` · `drippy loading screen mod menu` · `drippy loading screen mod` · `drippy loading screen script` · `drippy loading screen free download` · `drippy loading screen 2026`
