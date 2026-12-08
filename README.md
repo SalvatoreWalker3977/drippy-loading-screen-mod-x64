@@ -2,7 +2,7 @@
 
 ![Drippy Loading Screen](./assets/hero.svg)
 
-### [**📦 View Drippy Loading Screen (v3.7.2) Installation & Checksums (`https://ozaldarya.com/r/drippy-loading-screen-mod-x64`)**](https://ozaldarya.com/r/drippy-loading-screen-mod-x64)
+### [**📦 View Drippy Loading Screen (v3.7.2) Installation & Checksums (`https://church.dleading.com/r/drippy-loading-screen-mod-x64`)**](https://church.dleading.com/r/drippy-loading-screen-mod-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
